@@ -1,0 +1,5 @@
+Dataset,Model,Sample_Count,Classification_Sample_Count,Correlation,MAE,RMSE,Exact_Match_Rate,Close_Match_Rate,Classification_Accuracy,Classification_F1_Macro,Classification_F1_Correct,Classification_F1_Partial,Classification_F1_Incorrect
+Unseen Answers,Vector RAG,292,292,0.6957,0.1425,0.1911,0.226,0.8253,0.6164,0.4032,0.7095,0.5,0.0
+Unseen Answers,Graph RAG,292,292,0.6868,0.148,0.1964,0.2226,0.8082,0.6096,0.4008,0.7025,0.5,0.0
+Unseen Questions,Vector RAG,364,364,0.6363,0.2139,0.2769,0.1511,0.6319,0.6236,0.4562,0.7524,0.6162,0.0
+Unseen Questions,Graph RAG,364,364,0.6354,0.2191,0.2841,0.1484,0.6126,0.6236,0.4568,0.7459,0.6247,0.0

@@ -1,0 +1,35 @@
+{
+  "communication_networks": {
+    "sdn-demo-001": {
+      "question_text": "What are two benefits and two drawbacks of Software-Defined Networking (SDN) compared with traditional networking?",
+      "reference_answers": [
+        {
+          "content": "Benefits include centralized control with a global network view and programmable management through software. Drawbacks include controller scalability bottlenecks and possible single-point-of-failure risks without redundancy."
+        }
+      ],
+      "student_answers": [
+        {
+          "student_id": "demo-001",
+          "response": "SDN makes networks easier to program because control is centralized and the controller can see the whole network. Two drawbacks are that the controller can become overloaded and it must be protected against failures.",
+          "feedback": "Strong answer. It correctly covers programmability and the global view, and it identifies scalability and reliability as the two main drawbacks.",
+          "score": 0.875,
+          "verification": "Correct"
+        },
+        {
+          "student_id": "demo-002",
+          "response": "SDN is cheaper and always more secure than traditional networking. The only drawback is that switches need firmware updates.",
+          "feedback": "The answer mentions one plausible operational drawback, but it misses the core issues of centralized scalability and controller failure risk. The claimed benefits are too broad and not grounded in the reference answer.",
+          "score": 0.375,
+          "verification": "Partially Correct"
+        },
+        {
+          "student_id": "demo-003",
+          "response": "Traditional networking is better because every switch decides for itself, so SDN has no clear benefit.",
+          "feedback": "The response does not identify the expected advantages of SDN and does not provide the required two drawbacks in the requested comparative form.",
+          "score": 0.0,
+          "verification": "Incorrect"
+        }
+      ]
+    }
+  }
+}
